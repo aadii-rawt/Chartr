@@ -50,7 +50,7 @@ export const plans = [
     {
         id : "plan_ThWFy8Ky6NHkhv",
         name : "gold",
-        price : 400,
+        price : 1,
         features : [
             {
                 title : "Free Daily Pass",

@@ -106,7 +106,7 @@ const ReNewPlan = () => {
         amount: finalPrice,
         userId: user.uid,
         username: user.username,
-        email: "rawatadii060@gmail.com",
+        email: user.email,
         phone: user.phone,
       });
 
@@ -175,6 +175,16 @@ const ReNewPlan = () => {
   useEffect(() => {
     console.log(user, "user in renew plan");
     const handlePaymentResponse = async () => {
+      // Keep signup payments out of the renewal callback if PayU still uses
+      // the old renewal return URL during backend configuration rollout.
+      if (
+        searchParams.get("txnid") &&
+        sessionStorage.getItem("pendingPayUSignup")
+      ) {
+        navigate(`/select-plan?${searchParams.toString()}`, { replace: true });
+        return;
+      }
+
       const txnid = searchParams.get("txnid");
       const payment = searchParams.get("payment");
 

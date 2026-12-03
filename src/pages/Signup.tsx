@@ -40,7 +40,7 @@ const Signup = () => {
                 <div className="pricing-block-content">
                     <p className="pricing-plan">Basic</p>
                     <div className="price-value" data-currency="$ USD" data-currency-simple="USD">
-                        <p className="price-number">₹<span className="price-integer">100</span></p>
+                        <p className="price-number">₹<span className="price-integer">200</span></p>
                         {/* <div id="priceDiscountCent">/month</div> */}
                     </div>
                     {/* <div className="pricing-note">For 1 month</div> */}
@@ -64,7 +64,7 @@ const Signup = () => {
                 <div className="pricing-block-content">
                     <p className="pricing-plan">Starter</p>
                     <div className="price-value" data-currency="$ USD" data-currency-simple="USD">
-                        <p className="price-number">₹<span className="price-integer">250</span></p>
+                        <p className="price-number">₹<span className="price-integer">350</span></p>
                         {/* <div id="priceDiscountCent">/month</div> */}
                     </div>
                     <div className="pricing-note">For 1 month</div>
@@ -88,7 +88,7 @@ const Signup = () => {
                 <div className="pricing-block-content">
                     <p className="pricing-plan">Gold</p>
                     <div className="price-value" data-currency="$ USD" data-currency-simple="USD">
-                        <p className="price-number">₹<span className="price-integer">300</span></p>
+                        <p className="price-number">₹<span className="price-integer">400</span></p>
                         {/* <div id="priceDiscountCent">/month</div> */}
                     </div>
                     <div className="pricing-note">For 1 month</div>
@@ -112,7 +112,7 @@ const Signup = () => {
                 <div className="pricing-block-content">
                     <p className="pricing-plan">Premium</p>
                     <div className="price-value" data-currency="$ USD" data-currency-simple="USD">
-                        <p className="price-number">₹<span className="price-integer">500</span></p>
+                        <p className="price-number">₹<span className="price-integer">600</span></p>
                         {/* <div id="priceDiscountCent">/month</div> */}
                     </div>
                     <div className="pricing-note">For 2 month</div>

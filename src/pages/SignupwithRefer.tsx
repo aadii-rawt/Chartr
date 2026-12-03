@@ -87,17 +87,17 @@ const SignupwithRefer: React.FC = () => {
             required
           />
 
-          <input
+          {/* <input
             type="text"
             name="referral"
             placeholder="Referral Code"
             value={form.referral}
             onChange={handleChange}
             className="w-full p-3 rounded-lg bg-gray-100"
-          />
+          /> */}
 
           <button className="w-full bg-blue-600 text-white py-3 rounded-xl font-bold">
-            Continue 🚀
+            Continue 
           </button>
         </form>
       </div>
